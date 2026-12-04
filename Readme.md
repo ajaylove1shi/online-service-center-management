@@ -149,7 +149,7 @@ Your MP Online Service Center Management System should now be ready to use.
 
 | Role | Email | Password |
 | :--- | :--- | :--- |
-| **Admin** | `admin@mponline.local` | `password` |
+| **Admin** | `admin@example.com` | `password` |
 
 > **Security Tip:** Change all default passwords immediately after first login under **Staff & Roles**.
 
